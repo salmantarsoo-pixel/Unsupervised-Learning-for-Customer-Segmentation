@@ -1,0 +1,10 @@
+# Linguist language configuration for GitHub
+src/** linguist-language=Jupyter Notebook
+examples/** linguist-language=Jupyter Notebook
+tests/** linguist-language=Jupyter Notebook
+*.py linguist-language=Python
+# Treat notebooks as documentation
+notebooks/** linguist-documentation
+*.ipynb filter=lfs diff=lfs merge=lfs -text
+# Mark data as vendored
+data/** linguist-vendored
