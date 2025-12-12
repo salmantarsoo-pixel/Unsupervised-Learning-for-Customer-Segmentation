@@ -513,23 +513,6 @@ This project is licensed under the MIT License - see `LICENSE` for details.
 
 ---
 
-## References
-
-1. **K-Means Clustering**
-   - MacQueen, J. (1967). "Some methods for classification and analysis of multivariate observations"
-   
-2. **Silhouette Analysis**
-   - Rousseeuw, P. J. (1987). "Silhouettes: A graphical aid to the interpretation and validation of cluster analysis"
-   
-3. **Gaussian Mixture Models**
-   - Dempster, A. P., Laird, N. M., & Rubin, D. B. (1977). "Maximum likelihood from incomplete data via the EM algorithm"
-   
-4. **Clustering Evaluation**
-   - Davies, D. L., & Bouldin, D. W. (1979). "A Cluster Separation Measure"
-   - Caliński, T., & Harabasz, J. (1974). "A dendrite method for cluster analysis"
-
----
-
 ## Contact
 
 **Author**: Salman Tarsoo
@@ -538,6 +521,6 @@ This project is licensed under the MIT License - see `LICENSE` for details.
 
 ---
 
-**Last Updated**: 2024
+**Last Updated**: 2025
 **Project Version**: 1.0.0
 **Status**: Production Ready ✓
